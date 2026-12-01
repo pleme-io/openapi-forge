@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "bbc89d32fa1bced78c9d47873f6559087097b873266cb7860d30a7fcdd05d509",
+  "cargo_lock_sha256": "27fb780da0bee71496ce4f81b8534056eef2ea452036bb65ac6725d20bdf9b79",
   "manifest_sha256": {
-    "Cargo.toml": "ff893b8c71c219ca1a450536356f55a2833ee2b7ca747f551984a9a2bcc8daf7"
+    "Cargo.toml": "3e5dc454beec1341494eb5606d778c838cbd1b7773628958d5da25799a352b10"
   },
   "target_resolves": {
     "base": {
@@ -498,6 +498,7 @@
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
+          "alloc",
           "result",
           "std"
         ]
@@ -655,6 +656,26 @@
         "build_dependencies": [],
         "features": []
       },
+      "serde_spanned-1.1.3": {
+        "runtime_dependencies": [
+          {
+            "name": "serde_core",
+            "package_key": "serde_core-1.0.229",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": false,
+            "optional": true,
+            "target": null,
+            "tree": "target"
+          }
+        ],
+        "build_dependencies": [],
+        "features": [
+          "alloc",
+          "serde",
+          "std"
+        ]
+      },
       "syn-3.0.9": {
         "runtime_dependencies": [
           {
@@ -806,12 +827,146 @@
         "build_dependencies": [],
         "features": []
       },
+      "toml-1.2.3+spec-1.1.0": {
+        "runtime_dependencies": [
+          {
+            "name": "serde_core",
+            "package_key": "serde_core-1.0.229",
+            "kind": "normal",
+            "features": [
+              "alloc"
+            ],
+            "uses_default_features": false,
+            "optional": true,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "serde_spanned",
+            "package_key": "serde_spanned-1.1.3",
+            "kind": "normal",
+            "features": [
+              "alloc"
+            ],
+            "uses_default_features": false,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "toml_datetime",
+            "package_key": "toml_datetime-1.1.3+spec-1.1.0",
+            "kind": "normal",
+            "features": [
+              "alloc"
+            ],
+            "uses_default_features": false,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "toml_parser",
+            "package_key": "toml_parser-1.1.7+spec-1.1.0",
+            "kind": "normal",
+            "features": [
+              "alloc"
+            ],
+            "uses_default_features": false,
+            "optional": true,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "toml_writer",
+            "package_key": "toml_writer-1.2.0+spec-1.1.0",
+            "kind": "normal",
+            "features": [
+              "alloc"
+            ],
+            "uses_default_features": false,
+            "optional": true,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "winnow",
+            "package_key": "winnow-1.0.5",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": false,
+            "optional": true,
+            "target": null,
+            "tree": "target"
+          }
+        ],
+        "build_dependencies": [],
+        "features": [
+          "default",
+          "display",
+          "parse",
+          "serde",
+          "std"
+        ]
+      },
+      "toml_datetime-1.1.3+spec-1.1.0": {
+        "runtime_dependencies": [
+          {
+            "name": "serde_core",
+            "package_key": "serde_core-1.0.229",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": false,
+            "optional": true,
+            "target": null,
+            "tree": "target"
+          }
+        ],
+        "build_dependencies": [],
+        "features": [
+          "alloc",
+          "serde",
+          "std"
+        ]
+      },
+      "toml_parser-1.1.7+spec-1.1.0": {
+        "runtime_dependencies": [
+          {
+            "name": "winnow",
+            "package_key": "winnow-1.0.5",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": false,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          }
+        ],
+        "build_dependencies": [],
+        "features": [
+          "alloc",
+          "std"
+        ]
+      },
+      "toml_writer-1.2.0+spec-1.1.0": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": [
+          "alloc",
+          "std"
+        ]
+      },
       "unicode-ident-1.0.27": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
       },
       "unsafe-libyaml-norway-0.2.15": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
+      },
+      "winnow-1.0.5": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -1536,6 +1691,9 @@
     "serde_norway-0.9.42": {
       "edition": "2021"
     },
+    "serde_spanned-1.1.3": {
+      "edition": "2024"
+    },
     "syn-3.0.9": {
       "edition": "2021"
     },
@@ -1549,6 +1707,18 @@
     "thiserror-impl-2.0.21": {
       "edition": "2021",
       "proc_macro": true
+    },
+    "toml-1.2.3+spec-1.1.0": {
+      "edition": "2024"
+    },
+    "toml_datetime-1.1.3+spec-1.1.0": {
+      "edition": "2024"
+    },
+    "toml_parser-1.1.7+spec-1.1.0": {
+      "edition": "2024"
+    },
+    "toml_writer-1.2.0+spec-1.1.0": {
+      "edition": "2024"
     },
     "unicode-ident-1.0.27": {
       "edition": "2021"
@@ -1565,6 +1735,9 @@
           "path": "src/bin/run-parser-test-suite.rs"
         }
       ]
+    },
+    "winnow-1.0.5": {
+      "edition": "2021"
     },
     "zmij-1.0.23": {
       "edition": "2021",
